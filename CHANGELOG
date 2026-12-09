@@ -1,3 +1,7 @@
+v2.0.3
+- Fixed an issue that could cause duplicate icons in the macOS menu bar
+- Minor bug fixes and stability improvements
+
 v2.0.2
 - Fixed an issue where daily and calibration logs were wiped after macOS updates
 - Capped debug log size to prevent excessive disk usage
