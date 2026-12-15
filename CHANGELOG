@@ -1,3 +1,8 @@
+v2.0.4
+2026-12-15
+- macOS 27.3 Compatibility: Confirmed full support for macOS 27.3 with no crashes or unexpected charging to 100%.
+- Discharge Option: Added an option to immediately discharge to the upper limit after configuring charge limits.
+
 v2.0.3
 - Fixed an issue that could cause duplicate icons in the macOS menu bar
 - Minor bug fixes and stability improvements
