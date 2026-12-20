@@ -74,7 +74,7 @@ BattOpt веде журнали для відстеження тенденцій
 | Компонент | Mac на Intel | Apple Silicon (M1/M2/M3/M4) |
 | :--- | :--- | :--- |
 | **GUI** | macOS 11+ | macOS 11+ |
-| **CLI** | macOS 10.12+ | macOS 11+ |
+| **CLI** | macOS 10.7+ | macOS 11+ |
 
 ---
 
@@ -105,7 +105,7 @@ BattOpt веде журнали для відстеження тенденцій
 ### Пряме завантаження
 Завантажте останній інсталятор `.dmg` зі [сторінки релізів](https://battopt.buddha-path.top/latest.html).
 
-### Для користувачів macOS 10.12 - 10.15 (тільки CLI)
+### Для користувачів macOS 10.7 - 10.15 (тільки CLI)
 ```bash
 curl -sSL "[https://raw.githubusercontent.com/js4jiang5/BattOpt/main/install.sh](https://raw.githubusercontent.com/js4jiang5/BattOpt/main/install.sh)" | bash
 ```

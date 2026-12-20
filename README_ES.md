@@ -75,7 +75,7 @@ BattOpt mantiene registros para rastrear las tendencias de salud de su batería:
 | Componente | Macs con Intel | Apple Silicon (M1/M2/M3/M4) |
 | :--- | :--- | :--- |
 | **GUI** | macOS 11+ | macOS 11+ |
-| **CLI** | macOS 10.12+ | macOS 11+ |
+| **CLI** | macOS 10.7+ | macOS 11+ |
 
 ---
 
@@ -107,7 +107,7 @@ Desbloquee todo el potencial de la gestión de batería de su MacBook.
 ### Descarga directa
 Descargue el último instalador `.dmg` desde la [página de Lanzamientos](https://battopt.buddha-path.top/latest.html).
 
-### Para usuarios de macOS 10.12 - 10.15 (Solo CLI)
+### Para usuarios de macOS 10.7 - 10.15 (Solo CLI)
 ```bash
 curl -sSL "[https://raw.githubusercontent.com/js4jiang5/BattOpt/main/install.sh](https://raw.githubusercontent.com/js4jiang5/BattOpt/main/install.sh)" | bash
 ```

@@ -75,7 +75,7 @@ BattOpt は、健康状態の傾向を把握するためのログを保持しま
 | コンポーネント | Intel Mac | Apple シリコン (M1/M2/M3/M4) |
 | :--- | :--- | :--- |
 | **GUI** | macOS 11+ | macOS 11+ |
-| **CLI** | macOS 10.12+ | macOS 11+ |
+| **CLI** | macOS 10.7+ | macOS 11+ |
 
 ---
 
@@ -107,7 +107,7 @@ MacBook のバッテリー管理を最大限に活用しましょう。
 ### 直接ダウンロード
 [リリースページ](https://battopt.buddha-path.top/latest.html) から最新の `.dmg` インストーラーをダウンロードしてください。
 
-### macOS 10.12 - 10.15 ユーザー (CLI のみ)
+### macOS 10.7 - 10.15 ユーザー (CLI のみ)
 ```bash
 curl -sSL "[https://raw.githubusercontent.com/js4jiang5/BattOpt/main/install.sh](https://raw.githubusercontent.com/js4jiang5/BattOpt/main/install.sh)" | bash
 ```

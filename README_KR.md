@@ -76,7 +76,7 @@ BattOpt는 배터리 건강 상태 추세를 추적할 수 있도록 로그를 �
 | 구성 요소 | Intel Mac | Apple Silicon (M1/M2/M3/M4) |
 | :--- | :--- | :--- |
 | **GUI** | macOS 11+ | macOS 11+ |
-| **CLI** | macOS 10.12+ | macOS 11+ |
+| **CLI** | macOS 10.7+ | macOS 11+ |
 
 ---
 
@@ -108,7 +108,7 @@ MacBook 배터리 관리의 잠재력을 최대한 활용해 보세요.
 ### 직접 다운로드
 [Releases 페이지](https://battopt.buddha-path.top/latest.html)에서 최신 `.dmg` 설치 파일을 다운로드하세요.
 
-### macOS 10.12 - 10.15 사용자 (CLI 전용)
+### macOS 10.7 - 10.15 사용자 (CLI 전용)
 ```bash
 curl -sSL "[https://raw.githubusercontent.com/js4jiang5/BattOpt/main/install.sh](https://raw.githubusercontent.com/js4jiang5/BattOpt/main/install.sh)" | bash
 ```

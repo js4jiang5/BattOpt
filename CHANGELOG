@@ -1,3 +1,8 @@
+v2.0.5 (2026-12-20)
+Critical update for macOS 27 users.
+• Fixed an issue on macOS 27 that could cause a self-test failure and inadvertently disable charging and discharging controls.
+• Lowered CPU usage and battery drain by eliminating periodic helper calls from the GUI.
+
 v2.0.4
 2026-12-15
 - macOS 27.3 Compatibility: Confirmed full support for macOS 27.3 with no crashes or unexpected charging to 100%.
