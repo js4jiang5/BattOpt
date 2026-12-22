@@ -83,7 +83,7 @@ BattOpt maintains persistent logs to help you track health trends:
 | Component | Intel Macs | Apple Silicon (M1/M2/M3/M4) |
 | :--- | :--- | :--- |
 | **GUI** | macOS 11+ | macOS 11+ |
-| **CLI** | macOS 10.7+ | macOS 11+ |
+| **CLI** | OS X 10.7+ | macOS 11+ |
 > *Note: macOS 27 Golden Gate is fully supported now.*
 
 ---
@@ -116,7 +116,7 @@ Unlock the full potential of your MacBook battery management.
 ### Direct Download
 Download the latest `.dmg` installer from the [Releases Page](https://battopt.buddha-path.top/latest.html).
 
-### For macOS10.7 - 10.15 users (CLI only)
+### For macOS10.7 - macOS 10.15 users (CLI only)
 ```bash
 curl -sSL "https://raw.githubusercontent.com/js4jiang5/BattOpt/main/install.sh" | bash
 ```

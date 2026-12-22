@@ -82,7 +82,7 @@ BattOpt 提供持續性的記錄，協助您追蹤健康趨勢：
 | 組件 | Intel Macs | Apple Silicon (M1/M2/M3/M4) |
 | :--- | :--- | :--- |
 | **GUI** | macOS 11+ | macOS 11+ |
-| **CLI** | macOS 10.7+ | macOS 11+ |
+| **CLI** | OS X 10.7+ | macOS 11+ |
 > *備註：完整支援 macOS 27 Golden Gate。*
 
 ---
@@ -114,7 +114,7 @@ BattOpt 提供持續性的記錄，協助您追蹤健康趨勢：
 ### 直接下載
 從 [Releases 頁面](https://battopt.buddha-path.top/latest.html) 下載最新的 `.dmg` 安裝程式。
 
-### 針對 macOS 10.7 - 10.15 使用者（僅限 CLI）
+### 針對 OS X 10.7 - macOS 10.15 使用者（僅限 CLI）
 ```bash
 curl -sSL "https://raw.githubusercontent.com/js4jiang5/BattOpt/main/install.sh" | bash
 ```

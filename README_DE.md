@@ -75,7 +75,7 @@ BattOpt führt Protokolle, um den Zustand Ihrer Batterie zu verfolgen:
 | Komponente | Intel-Macs | Apple Silicon (M1/M2/M3/M4) |
 | :--- | :--- | :--- |
 | **GUI** | macOS 11+ | macOS 11+ |
-| **CLI** | macOS 10.7+ | macOS 11+ |
+| **CLI** | OS X 10.7+ | macOS 11+ |
 
 ---
 
@@ -107,7 +107,7 @@ Nutzen Sie das volle Potenzial des Batteriemanagements Ihres MacBooks.
 ### Direkter Download
 Laden Sie das neueste `.dmg`-Installationsprogramm von der [Releases-Seite](https://battopt.buddha-path.top/latest.html) herunter.
 
-### Für macOS 10.7 - 10.15 Benutzer (Nur CLI)
+### Für OS X 10.7 - macOS 10.15 Benutzer (Nur CLI)
 ```bash
 curl -sSL "[https://raw.githubusercontent.com/js4jiang5/BattOpt/main/install.sh](https://raw.githubusercontent.com/js4jiang5/BattOpt/main/install.sh)" | bash
 ```
