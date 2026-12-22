@@ -105,7 +105,7 @@ BattOpt веде журнали для відстеження тенденцій
 ### Пряме завантаження
 Завантажте останній інсталятор `.dmg` зі [сторінки релізів](https://battopt.buddha-path.top/latest.html).
 
-### Для користувачів OS X 10.7 - macOS 10.15 (тільки CLI)
+### Для користувачів OS X 10.7 – macOS 10.15 (лише CLI, усі функції Pro тепер розблоковані та безкоштовні)
 ```bash
 curl -sSL "[https://raw.githubusercontent.com/js4jiang5/BattOpt/main/install.sh](https://raw.githubusercontent.com/js4jiang5/BattOpt/main/install.sh)" | bash
 ```

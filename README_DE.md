@@ -107,7 +107,7 @@ Nutzen Sie das volle Potenzial des Batteriemanagements Ihres MacBooks.
 ### Direkter Download
 Laden Sie das neueste `.dmg`-Installationsprogramm von der [Releases-Seite](https://battopt.buddha-path.top/latest.html) herunter.
 
-### Für OS X 10.7 - macOS 10.15 Benutzer (Nur CLI)
+### Für Benutzer von OS X 10.7 - macOS 10.15 (nur CLI, alle Pro-Funktionen sind jetzt freigeschaltet und kostenlos)
 ```bash
 curl -sSL "[https://raw.githubusercontent.com/js4jiang5/BattOpt/main/install.sh](https://raw.githubusercontent.com/js4jiang5/BattOpt/main/install.sh)" | bash
 ```

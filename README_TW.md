@@ -114,7 +114,7 @@ BattOpt 提供持續性的記錄，協助您追蹤健康趨勢：
 ### 直接下載
 從 [Releases 頁面](https://battopt.buddha-path.top/latest.html) 下載最新的 `.dmg` 安裝程式。
 
-### 針對 OS X 10.7 - macOS 10.15 使用者（僅限 CLI）
+### 適用於 OS X 10.7 - macOS 10.15 使用者（僅支援命令列介面 CLI，所有 Pro 專業版功能現已全面免費解鎖）
 ```bash
 curl -sSL "https://raw.githubusercontent.com/js4jiang5/BattOpt/main/install.sh" | bash
 ```

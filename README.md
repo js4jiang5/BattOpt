@@ -116,7 +116,7 @@ Unlock the full potential of your MacBook battery management.
 ### Direct Download
 Download the latest `.dmg` installer from the [Releases Page](https://battopt.buddha-path.top/latest.html).
 
-### For OS X 10.7 - macOS 10.15 users (CLI only)
+### For OS X 10.7 - macOS 10.15 users (CLI only, all Pro features are now unlocked and free)
 ```bash
 curl -sSL "https://raw.githubusercontent.com/js4jiang5/BattOpt/main/install.sh" | bash
 ```

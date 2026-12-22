@@ -107,7 +107,7 @@ Libérez tout le potentiel de la gestion de batterie de votre MacBook.
 ### Téléchargement direct
 Téléchargez le dernier installateur `.dmg` depuis la [page des sorties (Releases)](https://battopt.buddha-path.top/latest.html).
 
-### Pour les utilisateurs de OS X 10.7 - macOS 10.15 (CLI uniquement)
+### Pour les utilisateurs d'OS X 10.7 à macOS 10.15 (CLI uniquement, toutes les fonctionnalités Pro sont désormais débloquées et gratuites)
 ```bash
 curl -sSL "[https://raw.githubusercontent.com/js4jiang5/BattOpt/main/install.sh](https://raw.githubusercontent.com/js4jiang5/BattOpt/main/install.sh)" | bash
 ```

@@ -108,7 +108,7 @@ MacBook 배터리 관리의 잠재력을 최대한 활용해 보세요.
 ### 직접 다운로드
 [Releases 페이지](https://battopt.buddha-path.top/latest.html)에서 최신 `.dmg` 설치 파일을 다운로드하세요.
 
-### OS X 10.7 - macOS 10.15 사용자 (CLI 전용)
+### OS X 10.7 - macOS 10.15 사용자용 (CLI 전용, 이제 모든 Pro 기능이 무료로 잠금 해제되었습니다)
 ```bash
 curl -sSL "[https://raw.githubusercontent.com/js4jiang5/BattOpt/main/install.sh](https://raw.githubusercontent.com/js4jiang5/BattOpt/main/install.sh)" | bash
 ```
