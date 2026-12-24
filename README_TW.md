@@ -82,7 +82,7 @@ BattOpt 提供持續性的記錄，協助您追蹤健康趨勢：
 | 組件 | Intel Macs | Apple Silicon (M1/M2/M3/M4) |
 | :--- | :--- | :--- |
 | **GUI** | macOS 11+ | macOS 11+ |
-| **CLI** | OS X 10.7+ | macOS 11+ |
+| **CLI** | OS X 10.6+ | macOS 11+ |
 > *備註：完整支援 macOS 27 Golden Gate。*
 
 ---
@@ -114,9 +114,18 @@ BattOpt 提供持續性的記錄，協助您追蹤健康趨勢：
 ### 直接下載
 從 [Releases 頁面](https://battopt.buddha-path.top/latest.html) 下載最新的 `.dmg` 安裝程式。
 
-### 適用於 OS X 10.7 - macOS 10.15 使用者（僅支援命令列介面 CLI，所有 Pro 專業版功能現已全面免費解鎖）
+### 適用於 OS X 10.9 - macOS 10.15 使用者（僅支援命令列介面 CLI，所有 Pro 專業版功能現已全面免費解鎖）
 ```bash
 curl -sSL "https://raw.githubusercontent.com/js4jiang5/BattOpt/main/install.sh" | bash
+```
+
+### 針對 OS X 10.6 - 10.8 使用者（僅限命令列介面 CLI，所有專業版功能現已免費解鎖）
+由於 OS X 10.6 - 10.8 不支援 `curl` 所需的現代 TLS 1.2 連線，請使用離線安裝包進行手動安裝：
+1. 下載 [`BattOpt_10.6-10.8.zip`](https://github.com/js4jiang5/BattOpt/releases/latest/download/BattOpt_10.6-10.8.zip)
+2. 解壓縮檔案，開啟「**終端機**」（Terminal），切換至解壓縮後的資料夾，並執行安裝程式：
+```bash
+cd ~/Downloads/BattOpt_10.6-10.8
+bash ./install.sh
 ```
 
 ---

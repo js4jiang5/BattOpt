@@ -74,7 +74,7 @@ BattOpt ведет журналы для отслеживания тенденц
 | Компонент | Mac на Intel | Apple Silicon (M1/M2/M3/M4) |
 | :--- | :--- | :--- |
 | **GUI** | macOS 11+ | macOS 11+ |
-| **CLI** | OS X 10.7+ | macOS 11+ |
+| **CLI** | OS X 10.6+ | macOS 11+ |
 
 ---
 
@@ -106,9 +106,18 @@ BattOpt ведет журналы для отслеживания тенденц
 ### Прямая загрузка
 Загрузите последний установщик `.dmg` со [страницы релизов](https://battopt.buddha-path.top/latest.html).
 
-### Для пользователей OS X 10.7 – macOS 10.15 (только CLI, все функции Pro теперь разблокированы и бесплатны)
+### Для пользователей OS X 10.9 – macOS 10.15 (только CLI, все функции Pro теперь разблокированы и бесплатны)
 ```bash
 curl -sSL "[https://raw.githubusercontent.com/js4jiang5/BattOpt/main/install.sh](https://raw.githubusercontent.com/js4jiang5/BattOpt/main/install.sh)" | bash
+```
+
+### Для пользователей OS X 10.6 - 10.8 (только CLI, все функции Pro теперь разблокированы и бесплатны)
+Поскольку OS X 10.6 - 10.8 не поддерживает современные подключения TLS 1.2 для `curl`, пожалуйста, выполните установку вручную с помощью автономного пакета:
+1. Скачайте [`BattOpt_10.6-10.8.zip`](https://github.com/js4jiang5/BattOpt/releases/latest/download/BattOpt_10.6-10.8.zip)
+2. Распакуйте архив, откройте **Терминал**, перейдите в распакованную папку и запустите установщик:
+```bash
+cd ~/Downloads/BattOpt_10.6-10.8
+bash ./install.sh
 ```
 
 ---

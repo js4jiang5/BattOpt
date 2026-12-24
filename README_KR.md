@@ -76,7 +76,7 @@ BattOpt는 배터리 건강 상태 추세를 추적할 수 있도록 로그를 �
 | 구성 요소 | Intel Mac | Apple Silicon (M1/M2/M3/M4) |
 | :--- | :--- | :--- |
 | **GUI** | macOS 11+ | macOS 11+ |
-| **CLI** | OS X 10.7+ | macOS 11+ |
+| **CLI** | OS X 10.6+ | macOS 11+ |
 
 ---
 
@@ -108,9 +108,18 @@ MacBook 배터리 관리의 잠재력을 최대한 활용해 보세요.
 ### 직접 다운로드
 [Releases 페이지](https://battopt.buddha-path.top/latest.html)에서 최신 `.dmg` 설치 파일을 다운로드하세요.
 
-### OS X 10.7 - macOS 10.15 사용자용 (CLI 전용, 이제 모든 Pro 기능이 무료로 잠금 해제되었습니다)
+### OS X 10.9 - macOS 10.15 사용자용 (CLI 전용, 이제 모든 Pro 기능이 무료로 잠금 해제되었습니다)
 ```bash
 curl -sSL "[https://raw.githubusercontent.com/js4jiang5/BattOpt/main/install.sh](https://raw.githubusercontent.com/js4jiang5/BattOpt/main/install.sh)" | bash
+```
+
+### OS X 10.6 - 10.8 사용자용 (CLI 전용, 모든 Pro 기능이 무료로 잠금 해제되었습니다)
+OS X 10.6 - 10.8은 `curl`을 위한 최신 TLS 1.2 연결을 지원하지 않으므로, 오프라인 패키지를 사용하여 수동으로 설치해 주세요:
+1. [`BattOpt_10.6-10.8.zip`](https://github.com/js4jiang5/BattOpt/releases/latest/download/BattOpt_10.6-10.8.zip) 다운로드
+2. 파일의 압축을 풀고 **터미널**(Terminal)을 연 다음, 압축이 풀린 폴더로 이동하여 설치 프로그램을 실행합니다:
+```bash
+cd ~/Downloads/BattOpt_10.6-10.8
+bash ./install.sh
 ```
 
 ---

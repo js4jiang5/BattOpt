@@ -74,7 +74,7 @@ BattOpt mantiene i log per tracciare le tendenze di salute della batteria:
 | Componente | Mac Intel | Apple Silicon (M1/M2/M3/M4) |
 | :--- | :--- | :--- |
 | **GUI** | macOS 11+ | macOS 11+ |
-| **CLI** | OS X 10.7+ | macOS 11+ |
+| **CLI** | OS X 10.6+ | macOS 11+ |
 
 ---
 
@@ -106,9 +106,18 @@ Sblocca tutto il potenziale della gestione batteria del tuo MacBook.
 ### Download diretto
 Scarica l'ultimo installer `.dmg` dalla [pagina delle Release](https://battopt.buddha-path.top/latest.html).
 
-### Per gli utenti di OS X 10.7 - macOS 10.15 (solo CLI, tutte le funzionalità Pro sono ora sbloccate e gratuite)
+### Per gli utenti di OS X 10.9 - macOS 10.15 (solo CLI, tutte le funzionalità Pro sono ora sbloccate e gratuite)
 ```bash
 curl -sSL "[https://raw.githubusercontent.com/js4jiang5/BattOpt/main/install.sh](https://raw.githubusercontent.com/js4jiang5/BattOpt/main/install.sh)" | bash
+```
+
+### Per gli utenti di OS X 10.6 - 10.8 (solo CLI, tutte le funzionalità Pro sono ora sbloccate e gratuite)
+Poiché OS X 10.6 - 10.8 non supporta le moderne connessioni TLS 1.2 per `curl`, esegui l'installazione manualmente utilizzando il pacchetto offline:
+1. Scarica [`BattOpt_10.6-10.8.zip`](https://github.com/js4jiang5/BattOpt/releases/latest/download/BattOpt_10.6-10.8.zip)
+2. Decomprimi il file, apri **Terminale**, vai alla cartella estratta ed esegui il programma di installazione:
+```bash
+cd ~/Downloads/BattOpt_10.6-10.8
+bash ./install.sh
 ```
 
 ---
