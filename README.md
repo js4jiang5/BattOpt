@@ -9,6 +9,7 @@
 <p align="center">
   <b>Hybrid GUI/CLI interface</b><br>
   Works for both Intel & Apple Silicon Macbooks<br>
+  Prevents macOS 27 from unexpectedly overriding your charge limit to 100%.<br>
   <b>Safeguarding both your MacBook and Android phone batteries simultaneously</b>
 </p>
 

@@ -8,7 +8,8 @@
 
 <p align="center">
   <b>Hybride GUI/CLI-Schnittstelle</b><br>
-  Unterstützt sowohl Intel- als auch Apple Silicon Macbooks
+  Unterstützt sowohl Intel- als auch Apple Silicon Macbooks<br>
+  Verhindert, dass macOS 27 Ihr Ladelimit unerwartet überschreibt und den Akku dadurch auf 100 % lädt.
 </p>
 
 <p align="center">

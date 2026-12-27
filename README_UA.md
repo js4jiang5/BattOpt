@@ -8,7 +8,8 @@
 
 <p align="center">
   <b>Гібридний інтерфейс GUI/CLI</b><br>
-  Працює на Macbook з процесорами Intel та Apple Silicon
+  Працює на Macbook з процесорами Intel та Apple Silicon<br>
+  Запобігає несподіваному перезапису ліміту заряджання в macOS 27, через що акумулятор заряджається до 100%.
 </p>
 
 <p align="center">

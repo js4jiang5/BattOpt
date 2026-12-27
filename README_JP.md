@@ -8,7 +8,8 @@
 
 <p align="center">
   <b>GUI/CLI ハイブリッドインターフェース</b><br>
-  Intel および Apple シリコン搭載 MacBook の両方に対応
+  Intel および Apple シリコン搭載 MacBook の両方に対応<br>
+  macOS 27 が充電上限を勝手に上書きして、100% まで充電してしまうのを防ぎます。
 </p>
 
 <p align="center">

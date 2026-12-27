@@ -9,6 +9,7 @@
 <p align="center">
   <b>GUI 與 CLI 雙介面設計</b><br>
   支援 Intel 與 Apple Silicon MacBook<br>
+  防止 macOS 27 意外覆蓋您的充電上限而將電池充至 100%。<br>
   <b>同時守護您的 MacBook 與安卓手機電池健康</b>
 </p>
 

@@ -8,7 +8,8 @@
 
 <p align="center">
   <b>Interfaccia ibrida GUI/CLI</b><br>
-  Funziona su Macbook Intel e Apple Silicon
+  Funziona su Macbook Intel e Apple Silicon<br>
+  Impedisce a macOS 27 di sovrascrivere inaspettatamente il limite di carica portando la batteria al 100%.
 </p>
 
 <p align="center">

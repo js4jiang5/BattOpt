@@ -8,7 +8,8 @@
 
 <p align="center">
   <b>GUI/CLI 하이브리드 인터페이스</b><br>
-  Intel 및 Apple Silicon MacBook 모두 지원
+  Intel 및 Apple Silicon MacBook 모두 지원<br>
+  macOS 27이 충전 상한선을 임의로 덮어써 100%까지 충전하는 것을 방지합니다。
 </p>
 
 <p align="center">

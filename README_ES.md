@@ -8,7 +8,8 @@
 
 <p align="center">
   <b>Interfaz híbrida GUI/CLI</b><br>
-  Compatible con Macbooks Intel y Apple Silicon
+  Compatible con Macbooks Intel y Apple Silicon<br>
+  Evita que macOS 27 anule inesperadamente tu límite de carga y cargue la batería al 100 %.
 </p>
 
 <p align="center">
