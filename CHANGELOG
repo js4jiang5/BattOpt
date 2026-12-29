@@ -1,3 +1,33 @@
+v2.0.6 (2026-12-29)
+Bug Fixes
+• Fixed an issue where restarting or shutting down was blocked while the BattOpt dashboard window was open.
+• Fixed a memory leak in the BattOpt daemon.
+• Fixed race conditions in SwiftUI.
+• Fixed an issue where the set limit result was not displayed in the CLI.
+
+New & Improved
+• Expanded compatibility down to OS X 10.6.
+• Unlocked all Pro features for free on OS X 10.6 through macOS 10.15.
+• Improved stability of MagSafe LED light control.
+
+Behavior Changes
+• Sailing Mode: When the battery level is within the sail range (between the lower and upper limits), charging now remains disabled unless the battery drops below the lower limit.
+
+[battopt1012]
+v2.0.6 (2026-12-29)
+Bug Fixes
+• Fixed a memory leak in the BattOpt daemon.
+• Fixed an issue where the set limit result was not displayed in the CLI.
+
+New & Improved
+• Expanded compatibility down to OS X 10.6.
+• Unlocked all Pro features for free on OS X 10.6 through macOS 10.15.
+• Improved stability of MagSafe LED light control.
+• CLI users can now immediately discharge to the upper limit after setting charge limits.
+
+Behavior Changes
+• Sailing Mode: When the battery level is within the sail range (between the lower and upper limits), charging now remains disabled unless the battery drops below the lower limit.
+
 v2.0.5 (2026-12-20)
 Critical update for macOS 27 users.
 • Fixed an issue on macOS 27 that could cause a self-test failure and inadvertently disable charging and discharging controls.
